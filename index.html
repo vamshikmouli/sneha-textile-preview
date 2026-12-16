@@ -1065,6 +1065,51 @@
   .mm .ftool > .fbtn,.mm .sortwrap{flex:1;}
   .mm .sortwrap .fbtn{width:100%;}
   .mm .shop-main .grid{grid-template-columns:1fr 1fr;}
+
+  /* signed-in home: app-style welcome card */
+  .app-end{height:48px;}
+  .mm .app-end{height:20px;}
+  .welcome{margin-top:22px;background:linear-gradient(120deg,#6d1a3c,#9c2b55);color:#fff;border-radius:22px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center;box-shadow:var(--shadow);}
+  .welcome .wl-top{display:flex;gap:14px;align-items:center;flex:1 1 280px;min-width:0;}
+  .welcome .av{width:54px;height:54px;border-radius:50%;background:#f3d08a;color:#4a0f2c;display:grid;place-items:center;font-family:var(--display);font-size:24px;font-weight:600;flex:none;}
+  .welcome h1{font-size:26px;color:#fff;margin:0;}
+  .welcome p{margin:3px 0 0;font-size:14px;opacity:.88;}
+  .wl-order{flex:1 1 360px;display:flex;align-items:center;gap:14px;background:#fff;color:var(--ink);border:0;border-radius:16px;padding:10px 16px 10px 12px;text-align:left;cursor:pointer;font:inherit;min-width:0;}
+  .wl-order .ths{display:flex;flex:none;}
+  .wl-order .th{width:42px;height:52px;border-radius:8px;overflow:hidden;flex:none;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.12);}
+  .wl-order .th + .th{margin-left:-12px;}
+  .wl-order .th img,.wl-order .th svg{width:100%;height:100%;object-fit:cover;display:block;}
+  .wl-order .wo-m{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;flex:1;}
+  .wl-order small{font-size:12.5px;color:var(--muted);font-weight:600;}
+  .wl-order .wo-go{display:flex;align-items:center;gap:6px;color:var(--brand);font-weight:700;font-size:14px;white-space:nowrap;}
+  .wl-order .wo-go svg{width:16px;height:16px;}
+  .wl-quick{flex:1 1 100%;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+  .wq{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);color:#fff;border-radius:14px;padding:11px 14px;font:inherit;font-weight:600;font-size:14px;cursor:pointer;text-align:left;min-width:0;}
+  .wq:hover{background:rgba(255,255,255,.2);}
+  .wq .ic{display:grid;place-items:center;flex:none;}
+  .wq .ic svg{width:19px;height:19px;}
+  .wq b{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .wq i{font-style:normal;background:#f3d08a;color:#4a0f2c;font-size:12px;font-weight:700;min-width:22px;height:22px;border-radius:11px;display:grid;place-items:center;padding:0 6px;}
+  .mm .welcome{margin:12px 0 0;padding:18px 16px;border-radius:20px;gap:14px;}
+  .mm .welcome h1{font-size:22px;}
+  .mm .welcome .av{width:46px;height:46px;font-size:20px;}
+  .mm .wl-order{flex-basis:100%;padding:10px 12px;}
+  .mm .wl-order .wo-go span{display:none;}
+  .mm .wl-quick{gap:8px;}
+  .mm .wq{flex-direction:column;gap:4px;padding:10px 6px;font-size:12.5px;text-align:center;position:relative;}
+  .mm .wq b{white-space:normal;}
+  .mm .wq i{position:absolute;top:6px;right:8px;min-width:18px;height:18px;font-size:11px;}
+  @media(max-width:620px){
+    .welcome{margin:12px 0 0;padding:18px 16px;border-radius:20px;gap:14px;}
+    .welcome h1{font-size:22px;}
+    .welcome .av{width:46px;height:46px;font-size:20px;}
+    .wl-order{flex-basis:100%;padding:10px 12px;}
+    .wl-order .wo-go span{display:none;}
+    .wl-quick{gap:8px;}
+    .wq{flex-direction:column;gap:4px;padding:10px 6px;font-size:12.5px;text-align:center;position:relative;}
+    .wq b{white-space:normal;}
+    .wq i{position:absolute;top:6px;right:8px;min-width:18px;height:18px;font-size:11px;}
+  }
 </style>
 </head>
 <body>
@@ -1113,6 +1158,8 @@ const I = {
   sign_out:{en:"Sign out", kn:"ಸೈನ್ ಔಟ್", hi:"साइन आउट"},
   signed_out:{en:"Signed out", kn:"ಸೈನ್ ಔಟ್ ಆಗಿದೆ", hi:"साइन आउट हो गया"},
   hello:{en:"Hello, {n}", kn:"ನಮಸ್ಕಾರ, {n}", hi:"नमस्ते, {n}"},
+  welcome_sub:{en:"Welcome back. New sarees are waiting for you.", kn:"ಮತ್ತೆ ಸ್ವಾಗತ. ಹೊಸ ಸೀರೆಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ.", hi:"फिर से स्वागत है। नई साड़ियाँ आपका इंतज़ार कर रही हैं।"},
+  latest_order:{en:"Your latest order", kn:"ನಿಮ್ಮ ಇತ್ತೀಚಿನ ಆರ್ಡರ್", hi:"आपका ताज़ा ऑर्डर"},
   my_orders:{en:"My orders", kn:"ನನ್ನ ಆರ್ಡರ್‌ಗಳು", hi:"मेरे ऑर्डर"},
   orders_n:{en:"{n} orders", kn:"{n} ಆರ್ಡರ್‌ಗಳು", hi:"{n} ऑर्डर"},
   no_my_orders:{en:"You haven't ordered yet", kn:"ನೀವು ಇನ್ನೂ ಆರ್ಡರ್ ಮಾಡಿಲ್ಲ", hi:"आपने अभी तक ऑर्डर नहीं किया"},
@@ -1846,7 +1893,7 @@ function homeTop(){
       <span class="lbl"><b>${t("cat_"+c)}</b><span>${t("n_sarees",{n:PRODUCTS.filter(p=>p.cat===c).length})} ${ic.arrow}</span></span></button>`).join("");
   const occTiles=[["wedding","p2",1],["festive","p7",0],["daily","p4",0],["office","p5",1],["party","p6",0]].map(([o,id,i])=>
     `<button class="occ-tile" data-act="occ" data-v="${o}"><span class="im"><img src="${photo(id,i)}" alt=""></span><b>${t("occ_"+o)}</b></button>`).join("");
-  return `<section class="hero2"><div class="hero2-in">
+  const intro = S.user ? welcomeTop() : `<section class="hero2"><div class="hero2-in">
       <div>
         <span class="eyebrow">${t("hero2_eyebrow")}</span>
         <h1>${t("hero_title")}</h1>
@@ -1861,11 +1908,22 @@ function homeTop(){
         <button class="float" data-act="cat" data-v="ilkal" data-scroll="1"><span class="th"><img src="${photo("p3",1)}" alt=""></span><span><b>${t("hero_badge_t")}</b><small>${t("hero_badge_s")}</small></span></button>
       </div>
     </div></section>
-    <div class="trust">${trust}</div>
+    <div class="trust">${trust}</div>`;
+  return `${intro}
     <div class="sh"><div><span class="kick">${t("kick_cat")}</span><h2>${t("shop_by_cat")}</h2></div></div>
     <div class="cats">${catTiles}</div>
     <div class="sh"><div><span class="kick">${t("kick_occ")}</span><h2>${t("shop_by_occ")}</h2></div></div>
     <div class="occ">${occTiles}</div>`;
+}
+function welcomeTop(){
+  const u=S.user, mine=S.orders.filter(o=>o.mine);
+  const act=mine.find(o=>o.status!=="delivered");
+  const q=(icn,label,n,a)=>`<button type="button" class="wq" data-act="${a}"><span class="ic">${icn}</span><b>${label}</b>${n?`<i>${n}</i>`:""}</button>`;
+  return `<section class="welcome">
+      <div class="wl-top"><div class="av">${esc(u.name[0])}</div><div><h1>${t("hello",{n:esc(u.name.split(" ")[0])})}</h1><p>${t("welcome_sub")}</p></div></div>
+      ${act?`<button type="button" class="wl-order" data-act="track" data-v="${act.id}">${thumbs(act)}<span class="wo-m"><small>${t("latest_order")} · ${act.id}</small>${statusPill(act.status)}</span><span class="wo-go"><span>${t("track_order")}</span>${ic.arrow}</span></button>`:""}
+      <div class="wl-quick">${q(ic.receipt,t("my_orders"),mine.length,"account")}${q(ic.heart,t("favourites"),favIds().length,"favs")}${q(ic.cart,t("cart"),cartCount(),"cart")}</div>
+    </section>`;
 }
 function homeBottom(){
   const cols=[["red","#a3182b"],["maroon","#6e1222"],["pink","#d9628c"],["orange","#d4611c"],["blue","#1f3f95"],["green","#17703a"],["yellow","#d7b21f"],["purple","#5b2683"],["ivory","#efe6d2"]]
@@ -1879,7 +1937,7 @@ function homeBottom(){
     </section>
     <div class="sh"><div><span class="kick">${t("kick_col")}</span><h2>${t("shop_by_colour")}</h2></div></div>
     <div class="colours">${cols}</div>
-    <div class="sh"><div><span class="kick">${t("kick_how")}</span><h2>${t("how_title")}</h2></div></div>
+    ${S.user?"":`<div class="sh"><div><span class="kick">${t("kick_how")}</span><h2>${t("how_title")}</h2></div></div>
     <div class="how">${how}</div>
     <section class="visit">
       <div class="im"><img src="${EXTRA.fabric}" alt=""></div>
@@ -1888,7 +1946,7 @@ function homeBottom(){
         <div class="ctas"><a class="btn wa" href="https://wa.me/" target="_blank" rel="noopener">${ic.chat}${t("chat_wa")}</a>
           <a class="btn ghost" href="https://maps.google.com/?q=Sneha+Textile+Belagavi" target="_blank" rel="noopener">${ic.pin}${t("directions")}</a></div>
       </div>
-    </section>`;
+    </section>`}`;
 }
 function norm(x){ return String(x||"").toLowerCase(); }
 function matches(p,q){
@@ -2393,6 +2451,7 @@ function footer(){
     <div class="proto">${t("proto_badge")}</div>
     <div>${t("proto_foot")}</div>
   </footer></div>`;
+  if(S.user) return `<div class="app-end" aria-hidden="true"></div>`;
   const fl=(label,act,v,extra)=>`<button class="fl" data-act="${act}" ${v?`data-v="${v}"`:""} ${extra||""}>${label}</button>`;
   return `<footer class="sitefoot"><div class="wrap">
     <div class="cols">
